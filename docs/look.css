@@ -1,0 +1,6 @@
+*{box-sizing:border-box}body{margin:0;background:#cfe6fb;color:#1b2558;font:17px/1.85 "Hiragino Maru Gothic ProN","BIZ UDGothic",system-ui,sans-serif}
+.en main,.en header{line-height:1.6}html:not(.en) [lang=en],html.en [lang=ja]{display:none}
+header{background:#1b2558;color:#fff;padding:22px 20px 40px;text-align:center}header img{width:104px;border-radius:24px;border:5px solid #ffd23c}h1{margin:10px 0 2px;font-size:1.65rem}header p{margin:0;opacity:.85}
+nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}nav a,nav button{font:inherit;font-weight:700;font-size:.92rem;border:0;border-radius:999px;padding:7px 18px;background:#3a4bb0;color:#fff;text-decoration:none;cursor:pointer}nav a[aria-current]{background:#ff8a1f}nav button{background:#ec4f9a}
+.strip{height:26px;margin-top:-13px;background:repeating-linear-gradient(115deg,#ff8a1f 0 26px,#fff 26px 52px)}
+main{max-width:760px;margin:0 auto;padding:26px 20px 60px}h2{font-size:1.15rem;margin:34px 0 6px;padding-left:14px;border-left:8px solid #ff8a1f;line-height:1.4}main p{margin:.5em 0}ul{margin:.4em 0;padding-left:1.4em}main a{color:#2436a8;font-weight:700}.sum{background:#fff;border-radius:18px;padding:14px 22px;margin-top:8px}footer{text-align:center;padding:18px;color:#1b2558;opacity:.75}

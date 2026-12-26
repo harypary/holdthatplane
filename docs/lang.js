@@ -1,0 +1,2 @@
+var h=document.documentElement,k="snowlang";function say(e){h.className=e?"en":"";h.lang=e?"en":"ja";document.title=h.dataset[e?"en":"ja"]}var s;try{s=localStorage.getItem(k)}catch(x){}var q=new URLSearchParams(location.search).get("lang")||s||(navigator.language||"").slice(0,2);say(q!="ja");
+document.addEventListener("DOMContentLoaded",function(){document.getElementById("flip").onclick=function(){var e=h.className!="en";say(e);try{localStorage.setItem(k,e?"en":"ja")}catch(x){}}})
